@@ -4,9 +4,8 @@ APK Expo के cloud (EAS) पर बनती है। इस कंप्य
 
 ## पहले से तैयार है
 
-- `apps/mobile/eas.json`: `preview` = अपने test की APK, `production` = Play Store की build। दोनों में Firebase के मान डले हैं (गुप्त नहीं हैं)।
-- Test APK कंप्यूटर के server से `http` पर जुड़ सकती है (`plugins/test-build-http.js`); production build में ये छूट नहीं है।
-- Test APK में server न मिले तो लॉगिन स्क्रीन पर **Server का पता** वाला डिब्बा आता है। कंप्यूटर का IP बदलने पर दोबारा APK बनाने की ज़रूरत नहीं।
+- `apps/mobile/eas.json`: `preview` = APK, `production` = Play Store की build। दोनों में Firebase के मान और Render वाले server का पता (`https://samaj16kheda-api.onrender.com/api/v1`) डला है।
+- कंप्यूटर के server से APK जाँचनी हो, तो `preview` के `env` में अपना पता और `EXPO_PUBLIC_TEST_BUILD: "1"` डालें; तभी `http` चलता है और लॉगिन स्क्रीन पर **Server का पता** वाला डिब्बा आता है।
 
 ## APK बनाना (PowerShell में, एक-एक करके)
 
@@ -26,6 +25,15 @@ APK Expo के cloud (EAS) पर बनती है। इस कंप्य
 3. APK दोबारा बनाने की ज़रूरत नहीं; कुछ मिनट बाद "Google से अंदर आएँ" चलने लगता है।
 
 ## Test करते समय
+
+- कंप्यूटर चालू रखने या एक network पर होने की ज़रूरत नहीं; APK Render वाले server से जुड़ती है।
+- Free plan में server सो जाता है: पहली बार खुलने में क़रीब 1 मिनट लग सकता है।
+- किसी प्रोफ़ाइल फ़ोटो पर हल्का watermark (सदस्य ID और तारीख़) दिख रहा है या नहीं, जाँच लें।
+
+## लोगों को देने से पहले
+
+Test प्रोफ़ाइल हटाएँ: `npm run test-users -w server -- --remove`। देखें [DEPLOY.md](DEPLOY.md)।
+
 
 - कंप्यूटर पर server चालू रहे (`npm run dev`), और फ़ोन व कंप्यूटर एक ही network पर हों।
 - कंप्यूटर का पता: `ipconfig` में Wi-Fi का **IPv4 Address**। `eas.json` में अभी `10.26.108.130` है।

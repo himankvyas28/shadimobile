@@ -47,6 +47,16 @@
       ],
       "@react-native-community/datetimepicker",
       "./plugins/test-build-http.js"
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "ed629edf-9c83-4ad9-8599-3b188cd0a931"
+      }
+    }
   }
 }

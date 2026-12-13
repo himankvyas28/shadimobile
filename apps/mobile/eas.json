@@ -20,8 +20,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "http://10.26.108.130:4000/api/v1",
-        "EXPO_PUBLIC_TEST_BUILD": "1"
+        "EXPO_PUBLIC_API_URL": "https://samaj16kheda-api.onrender.com/api/v1"
       }
     },
     "production": {
@@ -31,7 +30,7 @@
         "buildType": "app-bundle"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://api.EXAMPLE.in/api/v1"
+        "EXPO_PUBLIC_API_URL": "https://samaj16kheda-api.onrender.com/api/v1"
       }
     }
   },
