@@ -1,0 +1,41 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "base": {
+      "env": {
+        "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyBfYLHoMzlH-HAQrqpwwuu3H0bWwemRmEU",
+        "EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN": "samaj16kheda.firebaseapp.com",
+        "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "samaj16kheda",
+        "EXPO_PUBLIC_FIREBASE_APP_ID": "1:85178458901:web:bce54ce38f8a8917edbf1c",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "85178458901-03gcbq21smuc4hmi9ldnsq8mi0vue59o.apps.googleusercontent.com"
+      }
+    },
+    "preview": {
+      "extends": "base",
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "http://10.26.108.130:4000/api/v1",
+        "EXPO_PUBLIC_TEST_BUILD": "1"
+      }
+    },
+    "production": {
+      "extends": "base",
+      "autoIncrement": true,
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://api.EXAMPLE.in/api/v1"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

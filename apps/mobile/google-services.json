@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "85178458901",
+    "project_id": "samaj16kheda",
+    "storage_bucket": "samaj16kheda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85178458901:android:78b4439a3c65e681edbf1c",
+        "android_client_info": {
+          "package_name": "com.samaj16kheda.rishte"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "85178458901-03gcbq21smuc4hmi9ldnsq8mi0vue59o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3lvLdqEfOD4kU3QvJK7g-B2Sh_FGTHpg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "85178458901-03gcbq21smuc4hmi9ldnsq8mi0vue59o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

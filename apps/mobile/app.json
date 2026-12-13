@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "16 खेड़ा रिश्ते",
+    "slug": "samaj16kheda",
+    "scheme": "samaj16kheda",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.samaj16kheda.rishte"
+    },
+    "android": {
+      "package": "com.samaj16kheda.rishte",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF8EE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-image",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "प्रोफ़ाइल की फ़ोटो चुनने के लिए अनुमति दें।",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      "@react-native-google-signin/google-signin",
+      [
+        "expo-notifications",
+        {
+          "color": "#A8204E",
+          "defaultChannel": "default"
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "./plugins/test-build-http.js"
+    ]
+  }
+}
